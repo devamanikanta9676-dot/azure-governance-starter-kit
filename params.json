@@ -1,0 +1,11 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2018-05-01/subscriptionDeploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "rgName": { "value": "rg-governance-demo" },
+    "location": { "value": "centralindia" },
+    "budgetAmount": { "value": 1000 },
+    "contactEmail": { "value": "your-email@example.com" },
+    "roleName": { "value": "Reader" }
+  }
+}
